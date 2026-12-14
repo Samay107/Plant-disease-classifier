@@ -1,0 +1,16 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+dataset_cache/
+*.log
+.ipynb_checkpoints/
+*.pt
+.env.*
+kaggle.json
+.pytest_cache/
+.DS_Store
+Thumbs.db
+data/raw/
+data/cache/

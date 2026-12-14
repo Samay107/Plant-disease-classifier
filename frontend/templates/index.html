@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leaf Check · Plant disease classifier</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script src="{{ url_for('static', filename='app.js') }}" defer></script>
+</head>
+<body>
+  <header><a href="/" class="brand">Leaf Check<span class="brand-dot"></span></a><span>Plant disease classifier</span></header>
+  <main>
+    <section class="intro">
+      <p class="eyebrow">A closer look at your leaf</p>
+      <h1>What does your<br><em>leaf reveal?</em></h1>
+      <p>Upload a clear leaf photograph to explore the model’s predictions for the plant and its condition.</p>
+    </section>
+    <div class="workspace">
+      <section class="upload-panel" aria-labelledby="upload-heading">
+        <h2 id="upload-heading">Your photograph</h2>
+        <form id="upload-form">
+          <label class="dropzone" id="dropzone" for="image-input">
+            <input id="image-input" name="image" type="file" accept="image/jpeg,image/png,image/webp">
+            <span id="placeholder"><span class="upload-symbol" aria-hidden="true">↑</span><strong>Choose a leaf photo</strong><span>or drop it here</span></span>
+            <img id="preview" alt="Selected leaf photograph" hidden>
+          </label>
+          <div class="file-info"><span id="filename">JPEG, PNG or WebP · up to 10 MB</span><button id="clear" type="button" hidden>Remove</button></div>
+          <button class="primary" id="analyze" type="submit" disabled>Analyze photograph <span aria-hidden="true">↗</span></button>
+          <p id="status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+      <section class="result-panel" aria-labelledby="result-heading">
+        <div class="result-heading"><h2 id="result-heading">Model predictions</h2><span id="top-label" hidden>Top 3</span></div>
+        <div id="empty-result"><div class="empty-mark" aria-hidden="true">↗</div><h3>A photo is the first step.</h3><p>Your predictions will appear here after analysis.</p></div>
+        <div id="results" hidden></div>
+        <div class="note"><strong>Read results with care</strong><p>A leaf check runs before disease prediction. Both models can make mistakes, even with high scores. A detected leaf does not guarantee a correct disease prediction.</p></div>
+      </section>
+    </div>
+    <footer>Custom residual CNN · 38 plant and condition classes <span>Photos are processed in memory.</span></footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "images": 10948,
+  "correct": 10626,
+  "accuracy": 0.9705882352941176,
+  "loss": 0.08960819889989713,
+  "selected_epoch": 4,
+  "batch_size": 16,
+  "device": "cuda",
+  "max_lr": 0.001,
+  "lr_scheduler": "OneCycleLR",
+  "clip_norm": 1.0,
+  "amp": true,
+  "parameters": 1682502,
+  "seconds": 549.6117971000058,
+  "baseline_test_accuracy": 0.8700219218122032
+}
