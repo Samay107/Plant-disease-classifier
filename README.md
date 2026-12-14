@@ -109,7 +109,7 @@ Run package entry points with `-m` from the repository root:
 
 ```powershell
 python -m training.train_leaf --epochs 5
-python -m training.train_residual --epochs 8 --device auto
+python -m training.train_residual --epochs 4 --device auto
 ```
 
 **Leaf CNN:** batch size 16, Adam learning rate 0.0003, weight decay 0.0001 and online augmentation. Each epoch draws **2,974 images with replacement**, approximately balanced between the two classes. Balanced validation loss selects the checkpoint, and the selected model is evaluated on the complete held-out test set.
